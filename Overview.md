@@ -8,3 +8,6 @@ It features :
 * Filtering of lines based on content ( regex )
 * Automatic re-start detection
 * Colour coding of log levels 
+
+
+
