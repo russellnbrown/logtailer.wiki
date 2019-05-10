@@ -1,4 +1,3 @@
-Welcome to the logtailer wiki!
 
 Logtailer is a C# application to tail log files from a windows desktop. 
 
