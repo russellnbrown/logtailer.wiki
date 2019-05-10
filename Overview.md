@@ -8,7 +8,6 @@ It features :
 * Filtering of lines based on content ( regex )
 * Automatic re-start detection
 * Colour coding of log levels 
-
-![main gui screenshot]([[https://github.com/russellnbrown/logtailer/tree/master/screenshots/main.PNG|alt=octocat]])
+![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/main.PNG)
 
 
