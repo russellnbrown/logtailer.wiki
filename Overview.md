@@ -9,5 +9,6 @@ It features :
 * Automatic re-start detection
 * Colour coding of log levels 
 
+![main gui screenshot]([[https://github.com/russellnbrown/logtailer/tree/master/screenshots/main.PNG|alt=octocat]])
 
 
