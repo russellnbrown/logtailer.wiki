@@ -8,6 +8,19 @@ It features :
 * Filtering of lines based on content ( regex )
 * Automatic re-start detection
 * Colour coding of log levels 
+
+Screenshots.
+
+1. An unfiltered log file
 ![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/unfilteredmain.PNG)
+
+2. Filtered log file showing only Warning & above messages
+![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/levelfilter.PNG)
+
+3. Selection of a remote log file
+![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/remoteselect.PNG)
+
+
+
 
 
