@@ -2,7 +2,7 @@
 Logtailer is a C# application to display log files from either a local file or a file on a remote system via SSH. 
 
 It features :
-* Tailing of local and remote logs ( using ssh )
+* Tailing of local and remote logs ( using ssh with password or ppk files )
 * User definition of logging schemes ( log4, custom etc )
 * Filtering of lines based on log level ( debug, info, warn etc )
 * Filtering of lines based on content ( regex )
@@ -14,7 +14,7 @@ Screenshots.
 1. An unfiltered log file
 ![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/unfilteredmain.PNG)
 
-2. Filtered log file showing only Warning & above messages
+2. Filtered log file showing only 'Error' messages
 ![main screen gui](https://github.com/russellnbrown/logtailer/blob/master/screenshots/levelfilter.PNG)
 
 3. Selection of a remote log file
